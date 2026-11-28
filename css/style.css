@@ -28,7 +28,7 @@
     margin: 0 auto;
 }
 .promo {
-    min-height: 750px;
+    min-height: 450px;
     padding: 21px 0 93px 0;
     background-color: rgb(25, 6, 134);
 }
@@ -377,7 +377,7 @@
 .catalog-item__subtitle {
     margin-top: 20px;
     color: #06f119;
-    font-size: 16px;
+    font-size: 22px;
     font-weight: 700;
     text-align: center;
 }
