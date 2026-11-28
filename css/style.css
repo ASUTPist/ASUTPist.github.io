@@ -372,8 +372,7 @@
     display: block;
     margin: 0 auto;
 }
-.catalog-item__subtitle {
-    margin-top: 20px;
+.catalog-item__subtitle {   
     color: #06f119;
     font-size: 22px;
     font-weight: 700;
