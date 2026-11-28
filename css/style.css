@@ -60,6 +60,7 @@
     width: 625px;
     display: flex;
     justify-content: space-between;
+    text-align: center;
 }
 .promo__icon {
     width: 100px;
