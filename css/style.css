@@ -499,7 +499,7 @@
 .feedback {
     padding: 0 0 71px 0;
     width: 1460px;    
-    min-height: 650px;
+    min-height: 1200px;
     justify-content: center;
 }
 .feedback__content {
