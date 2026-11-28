@@ -501,6 +501,8 @@
 }
 .feedback {
     padding: 0 0 71px 0;
+    width: 460px;
+    height: 1270px;
 }
 .feedback__content {
     display: flex;
