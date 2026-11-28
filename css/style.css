@@ -502,8 +502,9 @@
 .feedback {
     padding: 0 0 71px 0;
     width: 460px;
-    height: 1270px;
-    min-height: 850px;
+    height: 870px;
+    min-height: 650px;
+    justify-content: center;
 }
 .feedback__content {
     display: flex;
